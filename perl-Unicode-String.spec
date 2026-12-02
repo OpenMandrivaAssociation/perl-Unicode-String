@@ -4,10 +4,10 @@
 Summary:	Unicode-String module for perl
 Name:		perl-%{modname}
 Version:	2.10
-Release:	4
+Release:	5
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}/
+Url:		https://metacpan.org/dist/Unicode-String
 Source0:	ftp://ftp.perl.org/pub/CPAN/modules/by-module/Unicode/%{modname}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	perl-devel >= 5.8.0
